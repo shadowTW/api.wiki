@@ -11,5 +11,5 @@ Example how to get the response urls
 ```py
 response = response.get("https://undefined.rip/api/nsfw")
 url = response.json()
-print(f"{url['url']} + {url['hentai']")
+print(f"{url['url']} + {url['hentai']}")
 ```
